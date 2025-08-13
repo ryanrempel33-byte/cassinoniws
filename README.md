@@ -1,0 +1,2 @@
+# cassinoniws
+aplicativo de casino 
